@@ -1,11 +1,26 @@
-## Hi there 👋
+## Hey, I'm Zyren 👋
 
-Junior Programmer | Aspiring Software & AI Engineer
+I'm a student and aspiring Software & AI Engineer who enjoys exploring technology, solving problems, and building things with code.
 
-💻 Python, C++ & MySQL
+### Interests
+- Software Development
+- Artificial Intelligence
+- Problem Solving
+- Automation & Technology
 
-🌱 Always learning and building.
+### Tech Stack
+- **Languages:** Python, C++
+- **Database:** MySQL
+- **Currently Exploring:** HTML & CSS, JavaScript
 
-🚀 Interested in Software Development & AI.
+### Currently
+- Strengthening my programming fundamentals.
+- Working on personal projects.
+- Learning new technologies and improving my skills.
 
-Build. Learn. Improve.
+### Goals
+To become a skilled software engineer or AI Engineer, build meaningful projects, and keep growing as a developer.
+
+---
+
+*"Build. Learn. Improve."*

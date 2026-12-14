@@ -23,4 +23,4 @@ To become a skilled software engineer or AI Engineer, build meaningful projects,
 
 ---
 
-*"Build. Learn. Improve."*
+### *"Build. Learn. Improve."*
